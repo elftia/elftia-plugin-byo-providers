@@ -137,8 +137,8 @@
     }
   ],
   "release": {
-    "epkgSha256": "bab146f2fcbc6c467c8eb7260f0a78ac4a4b8780f84a26787e404eb3a9f8c4f9",
-    "sidecarSha256": "eeab126b562b1c7a694a23139efe7aeacb4bcba1f30316a7795aaaf60c7fa78c",
+    "epkgSha256": "721d0b53de773287fb3d2101fd21532d59a2a121999c591c792ebee4b3923be8",
+    "sidecarSha256": "a161e0beabc12e1ce0c54fc356039e882c5e29dedf962c0f7d535d505a569f34",
     "size": 220531,
     "fileCount": 33,
     "treeSha256": "761c64c33b79ce5283d1ba87eaf65f285d0633fa2014fb8b668adcce2bc89d8b"
